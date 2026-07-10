@@ -1,0 +1,14 @@
+{
+  "name": "bab19-latihan-praktikum",
+  "version": "1.0.0",
+  "description": "Latihan Praktikum BAB 19 - Node.js dasar: menampilkan biodata di terminal dan membuat HTTP Server sederhana dengan routing.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "biodata": "node biodata.js"
+  },
+  "author": "Mahasiswa Pemrograman Dasar",
+  "license": "MIT",
+  "engines": { "node": ">=18.0.0" }
+}

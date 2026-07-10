@@ -1,0 +1,22 @@
+{
+  "name": "server-informasi-kampus",
+  "version": "1.0.0",
+  "description": "Mini Project BAB 20 - Server Informasi Kampus menggunakan Node.js murni (http module), sebagai tugas praktikum Pemrograman Dasar.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "http-server",
+    "praktikum",
+    "pemrograman-dasar",
+    "mini-project"
+  ],
+  "author": "Mahasiswa Pemrograman Dasar",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
